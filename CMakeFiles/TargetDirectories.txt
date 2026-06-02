@@ -1,0 +1,3 @@
+C:/Users/Mat/Downloads/VA3/3A-Discontinuidades/CMakeFiles/filtro_sobel.dir
+C:/Users/Mat/Downloads/VA3/3A-Discontinuidades/CMakeFiles/edit_cache.dir
+C:/Users/Mat/Downloads/VA3/3A-Discontinuidades/CMakeFiles/rebuild_cache.dir
