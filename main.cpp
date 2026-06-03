@@ -3,9 +3,10 @@
 #include <vector>
 #include <queue>
 #include <opencv2/opencv.hpp>
-//7.5) Detección de punto
-//7.6) Detección de líneas (0°, 45°, 90°, 135°)
-//11) Hough(líneas)
+//7.5: Detección de punto
+//7.6: Detección de líneas (0°, 45°, 90°, 135°)
+//7.7: Detección y encadenado de bordes (magnitud y dirección gradiente
+//11: Hough(líneas)
 namespace fs = std::filesystem;
 
 struct Pixel {
