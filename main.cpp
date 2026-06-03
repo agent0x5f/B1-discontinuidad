@@ -58,7 +58,7 @@ cv::Mat convolucionDerivativa(const cv::Mat& src, const cv::Mat& kernel) {
 //luego tomamos el pixel que brilló mas de los 4 para armar la mascara final
 void ejecutarDeteccionLineas(const cv::Mat& imgColor) {
     int umbral = 128;  //para descartar ruido
-    std::cout << "[Modulo] Iniciando Deteccion de Lineas Direccionales..." << std::endl;
+    std::cout << "Iniciando Deteccion de Lineas Direccionales..." << std::endl;
     cv::Mat img;
     cv::cvtColor(imgColor, img, cv::COLOR_BGR2GRAY);
 
@@ -88,7 +88,7 @@ cv::Mat ejecutarEncadenadoBordes(const cv::Mat& imgColor) {
     float T_mag = 150.0f; //para la conexicion entre similares
     float A_ang = 30.0f;
 
-    std::cout << "[Modulo] Iniciando Encadenado de Bordes (Sobel)..." << std::endl;
+    std::cout << "Iniciando Encadenado de Bordes (Sobel)..." << std::endl;
     cv::Mat img;
     cv::cvtColor(imgColor, img, cv::COLOR_BGR2GRAY);
 
@@ -173,7 +173,7 @@ cv::Mat ejecutarEncadenadoBordes(const cv::Mat& imgColor) {
 void ejecutarTransformadaHough(const cv::Mat& bordes) {
     int umbralVotos = 250; //a mayor, menos lineas rojas
 
-    std::cout << "[Modulo] Iniciando Transformada de Hough (Lineas)..." << std::endl;
+    std::cout << "Iniciando Transformada de Hough (Lineas)..." << std::endl;
     int ancho = bordes.cols;
     int alto = bordes.rows;
     int diagMax = std::ceil(std::sqrt(ancho * ancho + alto * alto));
